@@ -1,0 +1,14 @@
+{
+ "Cairo": "القاهره" ,
+ "min": "الصغري" ,
+ "max": "الكبري" ,
+ "clear sky" : "سماء صافيه",
+ "few clouds" : "غيوم قليلة",
+ "scattered clouds": "غيوم متفرقة",
+ "broken clouds": "متكسرة",
+ "shower rain": "زخات المطر",
+ "rain": "مطر",
+ "thunderstorm":"عاصفة رعدية",
+ "snow":"الثلج",
+ "mist":"شبورة"
+}
